@@ -1,0 +1,9 @@
+molty-royale-bot/
+├── main.py              # entry point multi bot
+├── bot.py               # logic bot
+├── ai.py                # AI handler
+├── monitor.py           # monitoring/log
+├── requirements.txt
+├── Procfile
+├── .env.example
+└── README.md
